@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operações em Banco de Dados</title>
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Operações em Banco de Dados</h1>
+    <p>SELECT • INSERT • UPDATE • DELETE</p>
+</header>
+<section class="card">
+    <h2>1. SELECT (Consulta)</h2>
+    <p>Usado para buscar dados no banco de dados. Pode selecionar colunas específicas, filtrar linhas, ordenar e combinar tabelas.</p>
+
+    <pre><code>SELECT * FROM clientes;  -- Seleciona tudo
+SELECT nome, email FROM clientes WHERE cidade = 'São Paulo';
+SELECT nome, idade FROM clientes WHERE idade &gt; 18 ORDER BY idade DESC;
+SELECT COUNT(*) FROM clientes WHERE cidade = 'Rio de Janeiro';</code></pre>
+</section>
+<section class="card">
+    <h2>2. INSERT (Inserção)</h2>
+    <p>Usado para adicionar novos registros em uma tabela.</p>
+
+    <pre><code>INSERT INTO clientes (nome, email, cidade)
+VALUES ('Ana Silva', 'ana@gmail.com', 'Rio de Janeiro');
+
+INSERT INTO clientes VALUES (10, 'Carlos Lima', 'carlos@gmail.com', 'Curitiba');</code></pre>
+</section>
+<section class="card">
+    <h2>3. UPDATE (Atualização)</h2>
+    <p>Modifica informações já armazenadas no banco.</p>
+
+    <pre><code>UPDATE clientes
+SET cidade = 'São Paulo'
+WHERE id = 5;
+
+UPDATE clientes SET email = 'novoemail@email.com'
+WHERE nome = 'Ana Silva';</code></pre>
+</section>
+<section class="card">
+    <h2>4. DELETE (Exclusão)</h2>
+    <p>Remove um ou mais registros da tabela.</p>
+
+    <pre><code>DELETE FROM clientes WHERE id = 5;
+DELETE FROM clientes WHERE cidade = 'Curitiba';</code></pre>
+</section>
+<section class="card">
+    <h2>Imagem Representativa</h2>
+    <img src="../arquivo/sasa.png", alt="img", class="img-sql">
+</section>
+
+<footer>
+    <p>Material educativo – Banco de Dados SQL</p>
+</footer>
+
+</body>
+</html>
